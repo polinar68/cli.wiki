@@ -9,3 +9,5 @@
 
 found 0 vulnerabilities
 → ~/octocat-classifier
+
+https://polinar68.github.io/cli/
